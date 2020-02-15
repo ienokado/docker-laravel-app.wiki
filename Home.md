@@ -1,1 +1,1 @@
-Welcome to the docker-laravel-app wiki!
+Welcome to the debayashi-koreyashi wiki!
