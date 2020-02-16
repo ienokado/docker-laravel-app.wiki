@@ -4,4 +4,4 @@
 - [[Git運用ルール]]
 
 ## 関連シート
-- https://drive.google.com/drive/u/0/folders/1IiAFEUkQGQDLMyHBcl5UzP1SX66Cck1P
+- https://docs.google.com/spreadsheets/d/1QVp4TR6DinppPi7VMya-snXaSF0lDsP9LDfr_VU-ty4
